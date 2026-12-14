@@ -81,6 +81,11 @@ h2 small{display:block;font-weight:400;font-size:13px;letter-spacing:.24em;text-
 .btn:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
 
 /* ---------- order form ---------- */
+.parking{padding:22px 12px 20px;border-bottom:1px solid var(--line);text-align:center}
+.parking h3{font-size:15px;letter-spacing:.12em;font-weight:600}
+.parking .venue{margin-top:18px;font-size:16px}
+.parking p{font-size:15px}
+.parking .map{margin-top:8px}
 .dress-code{margin:24px 0 0;padding:18px 12px;text-align:center;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .dress-code h3{margin:0 0 8px;font-size:15px;letter-spacing:.12em;font-weight:600}
 .dress-code p{margin:5px 0;line-height:1.6}
@@ -213,12 +218,7 @@ legend em{display:block;font-family:var(--script);font-style:normal;font-weight:
         </div>
         <label class="field" for="diet">飲食禁忌 Dietary restrictions <small>（選填 optional）</small></label>
         <textarea id="diet" name="diet" rows="3" maxlength="500" placeholder="例如：過敏、不吃的食物　e.g. allergies, foods you avoid"></textarea>
-        <div class="dress-code">
-          <h3>Dress Code Inspiration</h3>
-          <p>杏色・米色・大地色</p>
-          <p>Beige · Cream · Earthy Tones</p>
-          <p class="dress-note">以上色系僅供穿搭參考，歡迎依照自己的喜好自在搭配。<br>Colors are suggested for inspiration. Feel free to wear what makes you comfortable.</p>
-        </div>
+
 
         <button class="btn submit" type="submit" id="send">送出點餐 Send</button>
         <p class="msg" id="msg" role="alert"></p>
@@ -232,6 +232,21 @@ legend em{display:block;font-family:var(--script);font-style:normal;font-weight:
         <p class="preview" id="previewDone" hidden>預覽模式：這筆資料沒有被儲存。</p>
         <button class="btn" type="button" id="again">回到表單，繼續填寫<br>Back to the form</button>
       </div>
+
+        <div class="dress-code">
+          <h3>Dress Code Inspiration</h3>
+          <p>杏色・米色・大地色</p>
+          <p>Beige · Cream · Earthy Tones</p>
+          <p class="dress-note">以上色系僅供穿搭參考，歡迎依照自己的喜好自在搭配。<br>Colors are suggested for inspiration. Feel free to wear what makes you comfortable.</p>
+        </div>
+        <div class="parking">
+          <h3>停車資訊 Parking</h3>
+          <p class="venue">Zeist City Hall 市政廳</p>
+          <p>附近停車場<br>Car park near the city hall</p>
+          <a class="map" target="_blank" rel="noopener" href="https://maps.app.goo.gl/yAxTWB3j7xN37aTX7"><i></i>停車場地圖 Parking map</a>
+          <p class="venue">Bistoria 餐廳</p>
+          <p>餐廳旁附設停車場<br>On-site car park next to the restaurant</p>
+        </div>
     </section>
   </div></div>
   <div class="roll"></div>
